@@ -79,6 +79,7 @@
 |------|----------|----------|
 | Runway ML | Yes | Video Editing |
 | Pictory | Yes | AI Videos |
+| [videos.social](https://videos.social/?utm_source=ultimate-free-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d) | Yes | Blog/PDF to faceless video |
 | Synthesia | Limited | AI Avatars |
 | CapCut AI | Yes | Short Videos |
 | HeyGen | Limited | AI Avatars |
