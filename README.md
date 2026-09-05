@@ -103,6 +103,7 @@
 | Cursor AI | Yes | AI Code Editor |
 | Blackbox AI | Yes | Code Search |
 | CodiumAI | Yes | Code Testing |
+| [Agent QA](https://github.com/vostride/agent-qa) | Yes (software for permitted use) | Natural-language web and mobile testing; FSL-1.1-ALv2, provider costs separate |
 | Mutable AI | Limited | Code Generation |
 | Phind | Yes | Developer Search |
 | AskCodi | Limited | Coding Assistant |
