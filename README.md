@@ -211,6 +211,7 @@
 
 | Tool | Free Plan | Best For |
 |------|----------|----------|
+| [ChatPine](https://chatpine.com/skills) | Yes | Website FAQ chat (100 AI requests/month) |
 | Poe AI | Yes | Multi AI Chat |
 | Character AI | Yes | AI Chat |
 | ChatSonic | Yes | AI Assistant |
